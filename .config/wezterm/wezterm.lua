@@ -57,6 +57,21 @@ config.keys = {
       key = 'End',
     },
   },
+  {
+    key = 'n',
+    mods = 'SUPER',
+    action = wezterm.action.SpawnCommandInNewWindow {
+        cwd = wezterm.home_dir,
+    },
+  },
+}
+
+config.mouse_bindings = {
+  {
+    event = { Down = { streak = 1, button = "Middle" } },
+    mods = "NONE",
+    action = wezterm.action.Nop,
+  },
 }
 
 -- config.enable_kitty_keyboard = true

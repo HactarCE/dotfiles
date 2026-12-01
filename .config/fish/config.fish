@@ -1,10 +1,14 @@
+# The following lines were added by Docker Desktop to add commands to your PATH.
+export PATH="$PATH:/Users/andrew/.docker/bin"
+# End of Docker Desktop section.
+
 set -p PATH /opt/homebrew/bin
 set -p PATH ~/.cargo/bin
 set -p PATH ~/.local/bin
 set -p PATH ~/bin
 
 set -gx TERMINAL wezterm
-set -gx EDITOR code -w
+set -gx EDITOR zed -w
 set -gx HOSTNAME (prompt_hostname)
 
 # PFETCH CONFIG
@@ -205,8 +209,6 @@ function ymdmv --description "ymdmv <filename>"
     end
 end
 
-# ---
-
 function __fzf_git_sh
     # Get the absolute path to the parent directory of this script (i.e. the
     # parent directory of fzf-git.sh) to use in the key bindings to avoid
@@ -246,3 +248,14 @@ set -gx PAGER bat
 # # For recording
 # set -g fish_history "" # don't store history
 # cd ~/videos
+
+if string match -q "DTO-*" -- "$hostname"
+    set -gx EDITOR zed -w
+
+    # Ditto config
+    ulimit -n 4096
+    set -x DITTO_DEBUG 1
+    [ -f ~/.ditto/license ] && export DITTO_LICENSE=(cat ~/.ditto/license)
+    [ -f ~/.ditto/env.fish ] && source ~/.ditto/env.fish
+    set -x OP_BIOMETRIC_UNLOCK_ENABLED true
+end
