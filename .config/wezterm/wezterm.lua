@@ -59,7 +59,7 @@ config.keys = {
   },
 }
 
-config.enable_kitty_keyboard = true
+-- config.enable_kitty_keyboard = true
 
 -- -- For recording
 -- config.font_size = 28.0

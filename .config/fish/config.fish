@@ -61,6 +61,30 @@ abbr ru rustup
 abbr rb 'set -x RUST_BACKTRACE'
 abbr rl 'set -x RUST_LOG'
 
+# JJ
+abbr jba 'jj bookmark advance'
+abbr jba- 'jj bookmark advance --to @-'
+abbr jbam 'jj bookmark advance main'
+abbr jbam- 'jj bookmark advance main --to @-'
+abbr jd 'jj describe'
+abbr jd- 'jj describe @-'
+abbr je 'jj edit'
+abbr j- 'jj edit @-'
+abbr jg 'jj git'
+abbr jp 'jj git push --bookmark'
+abbr jpm 'jj git push --bookmark main'
+abbr jl 'jj log'
+abbr jll 'watch --color jj --ignore-working-copy log --color=always'
+abbr n 'jj new'
+abbr jn 'jj new'
+abbr jsp 'jj split'
+abbr jspi 'jj split --interactive'
+abbr jsq 'jj squash'
+abbr jsqi 'jj squash --interactive'
+abbr jsqt 'jj squash --to'
+abbr jsqit 'jj squash --interactive --to'
+abbr js 'jj status'
+
 # GIT
 abbr grbia 'git rebase -i --autosquash'
 abbr gfu 'git commit -v --fixup'
@@ -132,7 +156,7 @@ abbr cl clear
 abbr cls clear
 abbr cx 'chmod +x'
 abbr c- x 'chmod -x'
-abbr du 'dust -s'
+abbr du 'dust -so si'
 abbr fn functions
 abbr i insect
 abbr jaj 'java -jar'
@@ -146,7 +170,6 @@ abbr rsync 'rsync --progress'
 abbr suno 'sudo nano'
 abbr sus 'sudo -s'
 abbr tb 'nc termbin.com 9999'
-abbr nn jj
 abbr unp 'unp -U'
 abbr zx zoxide
 
