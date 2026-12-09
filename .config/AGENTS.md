@@ -42,6 +42,19 @@ Launch GUI or long-lived processes with the `terminal` tool; an `&` inside a
 `bash` call is hoisted to the whole command, so the pid you capture is the
 shell's.
 
+## Version control
+
+MUST use jj instead of git when inside a jj repo.
+
+- Before changing files: `jj new`, if working copy has any changes
+- After making changes: `jj describe -m "commit description"`
+
+## Linear
+
+Tickets of the form SDKS-xxxx are in Linear. Access them via the `linear` CLI command.
+
+MUST NOT make changes in Linear without explicit permission from the user. Ask if uncertain.
+
 ## Filesystem scope
 
 When working on a task within a repo, never search outside the workspace or `/tmp`. No `find /`, `find ~`, `ls ~`, `grep -r ~`, or any glob rooted above the working directory. Scope every `find`/`grep` to the repo or a path you were given.
